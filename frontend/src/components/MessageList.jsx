@@ -106,7 +106,7 @@ export default function MessageList({
 
                 {message.deleted ? (
                   <p className="m-0 pr-1 text-sm font-semibold italic text-[#8696a0]">
-                    This message was deleted
+                    This message has been deleted.
                   </p>
                 ) : editingMessageId === messageId ? (
                   <div className="mt-2 flex flex-col gap-2">
